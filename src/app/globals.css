@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* =========================================================
+   Design tokens — matched from reference screenshots
+   Background: near-black. Accent: solid red. Display font:
+   Bebas Neue (condensed poster caps). Body: DM Sans.
+   ========================================================= */
+@theme {
+  --color-background: #0a0a0a;
+  --color-foreground: #ffffff;
+
+  --color-surface: #111111;
+  --color-surface-2: #161616;
+  --color-border: #262626;
+
+  --color-muted: #a3a3a3;
+  --color-muted-2: #737373;
+
+  --color-red: #ff3b30;
+  --color-red-dim: #d92c22;
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), "Arial Narrow", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.eyebrow {
+  font-family: var(--font-body), system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-red);
+  font-weight: 600;
+  font-size: 0.78rem;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+  margin-bottom: 0.5rem;
+}
+
+.check-label {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--color-red);
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

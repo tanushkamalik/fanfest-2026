@@ -1,0 +1,6 @@
+FanFest 2026 — Replica — Hosted Application Link
+
+Replace this line with your live deployed URL after deploying to Vercel/Netlify/Render, e.g.:
+https://your-project-name.vercel.app
+
+Steps to get this URL: see "4. Deploy" in README.md
